@@ -35,33 +35,37 @@
 </header>
 
 <main>
-<h1>Research</h1>
+<h1 class="only-readers">Research</h1>
 
-<p>My interests are financial econometrics, empirical asset pricing, and monetary economics and macro-finance.</p>
+<p>My interests are empirical asset pricing, monetary policy, and financial econometrics.</p>
 
 <h2>How many factors move interest rates at FOMC announcements?</h2>
 <p class="meta">Applied project for the M.S. in Economics (ECN 593), Arizona State University, December 2026</p>
-<p>G&uuml;rkaynak, Sack and Swanson (2005) find two factors in the reaction of interest rates to FOMC announcements, and Swanson (2021) finds three. Both papers use a test that follows Cragg and Donald (1997). I apply the GMM estimator of Ahn and Perez (2010) to the same rates and compare the two methods. On Swanson's dates both count three factors. The Cragg and Donald test is the less stable of the two. Both methods count more factors when rates of neighboring maturities are added to the panel. This project continues the term paper below.</p>
+<p>When the Federal Reserve announces a policy decision, interest rates of all maturities move within minutes. This paper asks how many common factors are behind these moves. G&uuml;rkaynak, Sack and Swanson (2005) find two and Swanson (2021) finds three, with the same test. I compare that test with the GMM estimator of Ahn and Perez (2010). On Swanson's dates both find three factors. In simulated data with correlated noise the test used in those papers finds too many factors in 42% of panels, against 10 to 15% for Ahn and Perez.</p>
 <p class="links"><a href="https://tugsuz.github.io/fomc-rate-factors/Tugsuz_FOMC_rate_factors.pdf">Paper (PDF)</a> <span class="bar" aria-hidden="true">|</span> <a href="https://tugsuz.github.io/fomc-rate-factors/">Project page</a> <span class="bar" aria-hidden="true">|</span> <a href="https://github.com/tugsuz/fomc-rate-factors">Code</a></p>
 
 <h2>Do FOMC statements change the factor structure of returns?</h2>
 <p class="meta">Term paper for ECN 791 (Advanced Econometrics), Arizona State University, November 2026</p>
-<p>Does an FOMC statement add a new common factor to returns, or does it only rescale the factors that are always there? I use 30-minute panels of large stocks and ETFs from TAQ (167 statement days, 2005 to 2025) and of rate futures and Treasury yields (243 statements), with matched control days. In 2013 to 2019 stocks show one common factor beyond the market around a statement. It is absent on control days, and the two-year yield change explains 51% of its variance. I count factors with the eigenvalue-ratio estimator of Ahn and Horenstein (2013) and with GMM and canonical-correlation estimators. Each estimator is checked by Monte Carlo simulation at the actual sample sizes.</p>
+<p>This paper asks whether a Federal Reserve policy statement adds a new common factor to stock returns, or only rescales the factors that are always there. I compare 30-minute returns of large stocks and ETFs around statements with returns on matched control days, using the estimator of Ahn and Horenstein (2013). In 2013 to 2019 stocks show one factor beyond the market around statements and none on control days. The two-year yield change explains about half of its variance.</p>
 <p class="links"><a href="https://github.com/tugsuz/fomc-factor-structure/blob/main/paper/Tugsuz_FOMC_factor_structure_term_paper.pdf">Paper (PDF)</a> <span class="bar" aria-hidden="true">|</span> <a href="https://tugsuz.github.io/fomc-factor-structure/">Project page</a> <span class="bar" aria-hidden="true">|</span> <a href="https://github.com/tugsuz/fomc-factor-structure">Code</a></p>
 
 <h2>Alpha Decay: the half-life of a market edge</h2>
 <p class="meta">Independent research, 2026</p>
-<p>Long-short returns on 189 published stock signals are 45% lower after publication than in the original samples (1926 to 2024). McLean and Pontiff (2016) report 58% for 97 signals. The extra drop at the publication date is not significant. I also forecast monthly returns on 1.9 million stock-months from 153 firm characteristics with linear models, boosted trees and neural networks, refit yearly over 30 test years. Using characteristics before they were published raises the Huber regression's net Sharpe ratio from 0.36 to 0.70 in the value-weighted portfolio. For boosted trees the gap is not significant.</p>
+<p>Once a stock return signal is published, investors can trade on it. This paper asks how much of its return remains. For 189 published signals, long-short returns are 45% lower after publication than in the original samples.</p>
 <p class="links"><a href="https://tugsuz.github.io/alpha-decay/alpha-decay.pdf">Paper (PDF)</a> <span class="bar" aria-hidden="true">|</span> <a href="https://tugsuz.github.io/alpha-decay/">Project page</a> <span class="bar" aria-hidden="true">|</span> <a href="https://github.com/tugsuz/alpha-decay">Code</a></p>
 
 <h2>Energy import concentration, diversification, and welfare: evidence from T&uuml;rkiye</h2>
 <p class="meta">M.A. thesis, Bilkent University, 2025. Advisor: Sang Seok Lee</p>
-<p>I built the dataset from Bloomberg and national regulator sources. I solved supplier-choice models for optimal import shares under disruption risk, and I computed the welfare cost of a 2022 Russian supply cut-off with a DSGE trade-network model.</p>
+<p>This thesis studies how a country that imports energy should divide its purchases among suppliers when a supplier may cut off supply. I apply a supplier-choice model to Turkey and estimate the welfare cost of a hypothetical Russian cut-off.</p>
 <p class="links"><a href="https://repository.bilkent.edu.tr/items/dfc8c276-2834-4e55-809b-434cd37fdb12">Full text</a></p>
+
+<h2>Look-ahead bias in LLM readings of Fed statements</h2>
+<p class="meta">Work in progress, an extension of the M.S. applied project</p>
+<p>A language model may already know what happened after an old Fed statement, so its reading of the statement may use hindsight. This project compares the model's reading of the original text and of a text with identifying details removed, following the entity neutering method of Engelberg, Manela, Mullins and Vulicevic (2025).</p>
 
 <h2 class="ruled">Research assistance</h2>
 
-<p>From January 2022 to August 2024 I was a research assistant to Prof. Emin Karag&ouml;zo&#287;lu at Bilkent University. I helped design and run a randomized lab experiment with 216 participants and 3 treatments, including its ethics submission. I built the final dataset by hand-coding participants' chat messages and ran the regressions in R.</p>
+<p>From January 2022 to August 2024 I was a research assistant to Prof. Emin Karag&ouml;zo&#287;lu at Bilkent University.</p>
 
 <p>The paper is <a href="https://doi.org/10.1017/eec.2026.10047">B&uuml;y&uuml;kboyac&#305;, Karag&ouml;zo&#287;lu and K&uuml;&ccedil;&uuml;k&#351;enel, &quot;Earned entitlements and risky investments in bargaining: an experiment&quot;, <cite>Experimental Economics</cite> 28(5), 1041-1063, 2025</a>. I am credited for research assistance.</p>
 
